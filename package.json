@@ -1,0 +1,11 @@
+{
+  "name": "my-node-app", // 例
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js" // 👈 あなたのメインファイルがserver.jsの場合
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1" // 例
+  }
+}
